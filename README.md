@@ -1,0 +1,1 @@
+# Person-and-Other-Daily-Life-Objects-Detection-20-Classes-using-YOLO
